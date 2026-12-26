@@ -1,5 +1,5 @@
 // Two Stars, Would Nap Again — entry for u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd.
-// A one-line review of the year: procrastination, pajamas, credits.
+// A one-line review of the year: procrastination, pajamas, and credits.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
