@@ -2,7 +2,7 @@
 
 [![make.fun · u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)
 
-My entry for the make.fun bounty **Two Stars, Would Nap Again** (u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd), deadline 2026-12-26 16:00 Asia/Shanghai, $2.01 pool, 10 places paid.
+This repository holds my entry for the make.fun bounty **Two Stars, Would Nap Again** (u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd), deadline 2026-12-26 16:00 Asia/Shanghai, $2.01 pool, 10 places paid.
 
 > 2026: a slow-burn drama where the lead kept saying 'next week' until the credits rolled over him still in his pajamas. Two stars, would nap through again.
 
